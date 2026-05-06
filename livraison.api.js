@@ -54,6 +54,14 @@ export async function getMesLivraisonsApi() {
   return response.data;
 }
 
+export async function updateStatutLivraisonApi(idLivraison, payload) {
+  const response = await api.put(`/livraisons/${idLivraison}/statut`, {
+    statut: payload.statut,
+  });
+
+  return response.data;
+}
+
 /**
  * PROCHAINE LIVRAISON
  *
@@ -133,19 +141,6 @@ export async function getLivraisonDetailApi(idLivraison) {
  * Route backend:
  * PUT /api/livraisons/:idLivraison/statut
  *
- * À garder si ton backend autorise le livreur connecté
- * à modifier le statut de ses propres livraisons.
- */
-export async function updateStatutLivraisonApi(idLivraison, payload) {
-  const response = await api.put(`/livraisons/${idLivraison}/statut`, {
-    statut: payload.statut,
-    note: payload.note || "",
-  });
-
-  return response.data;
-}
-
-/**
  * HISTORIQUE LIVREUR
  *
  * Route utilisée:
