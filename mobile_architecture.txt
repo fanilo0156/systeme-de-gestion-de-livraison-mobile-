@@ -1,0 +1,128 @@
+gestion_livraison/
+│
+├── backend/                         
+│
+├── frontend/                        
+│
+└── mobile-livraison/               
+    │
+    ├── App.js
+    ├── app.json
+    ├── package.json
+    ├── babel.config.js
+    ├── .env
+    │
+    └── src/
+        │
+        ├── api/
+        │   ├── axios.js
+        │   ├── auth.api.js
+        │   ├── livraison.api.js
+        │   ├── livreur.api.js
+        │   └── utilisateur.api.js
+        │
+        ├── assets/
+        │   ├── images/
+        │   └── icons/
+        │
+        ├── components/
+        │   │
+        │   ├── common/
+        │   │   ├── Button.jsx
+        │   │   ├── Card.jsx
+        │   │   ├── Input.jsx
+        │   │   ├── Loader.jsx
+        │   │   ├── EmptyState.jsx
+        │   │   ├── ErrorMessage.jsx
+        │   │   ├── StatusBadge.jsx
+        │   │   └── ConfirmModal.jsx
+        │   │
+        │   ├── layout/
+        │   │   ├── AppHeader.jsx
+        │   │   ├── BottomTabs.jsx
+        │   │   ├── SidebarMenu.jsx
+        │   │   └── ScreenContainer.jsx
+        │   │
+        │   ├── livraison/
+        │   │   ├── LivraisonCard.jsx
+        │   │   ├── LivraisonDetailCard.jsx
+        │   │   ├── LivraisonList.jsx
+        │   │   ├── LivraisonForm.jsx
+        │   │   ├── LivraisonStatusBadge.jsx
+        │   │   └── UpdateStatutForm.jsx
+        │   │
+        │   └── livreur/
+        │       ├── LivreurCard.jsx
+        │       ├── LivreurList.jsx
+        │       ├── LivreurStatusBadge.jsx
+        │       └── AssignLivreurModal.jsx
+        │
+        ├── screens/
+        │   │
+        │   ├── auth/
+        │   │   ├── LoginScreen.jsx
+        │   │   └── RegisterScreen.jsx
+        │   │
+        │   ├── admin/
+        │   │   ├── AdminDashboardScreen.jsx
+        │   │   ├── AdminLivraisonsScreen.jsx
+        │   │   ├── AdminCreateLivraisonScreen.jsx
+        │   │   ├── AdminGestionLivreurScreen.jsx
+        │   │   ├── AdminHistoriqueScreen.jsx
+        │   │   └── AdminLivraisonDetailScreen.jsx
+        │   │
+        │   └── livreur/
+        │       ├── LivreurDashboardScreen.jsx
+        │       ├── MesLivraisonsScreen.jsx
+        │       ├── LivreurHistoriqueScreen.jsx
+        │       ├── ProfilScreen.jsx
+        │       ├── LivreurLivraisonDetailScreen.jsx
+        │       └── UpdateStatutScreen.jsx
+        │
+        ├── navigation/
+        │   ├── RootNavigator.jsx
+        │   ├── AuthNavigator.jsx
+        │   ├── RoleNavigator.jsx
+        │   ├── AdminNavigator.jsx
+        │   └── LivreurNavigator.jsx
+        │
+        ├── context/
+        │   ├── AuthContext.jsx
+        │   ├── LanguageContext.jsx
+        │   └── ThemeContext.jsx
+        │
+        ├── hooks/
+        │   ├── useAuth.js
+        │   ├── useLanguage.js
+        │   ├── useTheme.js
+        │   ├── useAdminDashboard.js
+        │   ├── useAdminLivraisons.js
+        │   ├── useAdminHistorique.js
+        │   ├── useAdminGestionLivreur.js
+        │   ├── useMesLivraisons.js
+        │   ├── useLivreurHistorique.js
+        │   ├── useLivraisonDetail.js
+        │   └── useUpdateStatut.js
+        │
+        ├── i18n/
+        │   ├── auth.translations.js
+        │   ├── common.translations.js
+        │   ├── admin.translations.js
+        │   ├── livraison.translations.js
+        │   └── livreur.translations.js
+        │
+        ├── utils/
+        │   ├── storage.js
+        │   ├── apiResponse.js
+        │   ├── formatDate.js
+        │   ├── formatStatus.js
+        │   ├── formatPriority.js
+        │   ├── validators.js
+        │   └── constants.js
+        │
+        └── styles/
+            ├── colors.js
+            ├── spacing.js
+            ├── typography.js
+            ├── shadows.js
+            └── globalStyles.js
