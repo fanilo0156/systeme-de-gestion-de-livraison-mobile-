@@ -4,6 +4,7 @@ import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import AppHeader from "../components/layout/AppHeader";
 import BottomTabs from "../components/layout/BottomTabs";
 
+import mesLivraisonsTranslations from "../i18n/mesLivraisons.translations";
 import LivreurDashboardScreen from "../screens/livreur/LivreurDashboardScreen";
 import MesLivraisonsScreen from "../screens/livreur/MesLivraisonsScreen";
 import LivreurHistoriqueScreen from "../screens/livreur/LivreurHistoriqueScreen";
@@ -33,7 +34,10 @@ function renderHeader({ navigation, options }) {
 
 function LivreurTabs() {
   const { language } = useLanguage();
+
   const t = livreurTranslations[language] || livreurTranslations.fr;
+  const mt =
+    mesLivraisonsTranslations[language] || mesLivraisonsTranslations.fr;
 
   return (
     <Tab.Navigator
@@ -58,9 +62,9 @@ function LivreurTabs() {
         name="MesLivraisons"
         component={MesLivraisonsScreen}
         options={{
-          title: t.mesLivraisonsTitle,
-          headerSubtitle: t.mesLivraisonsSubtitle,
-          tabBarLabel: t.mesLivraisons,
+          title: mt.mesLivraisonsTitle,
+          headerSubtitle: mt.mesLivraisonsSubtitle,
+          tabBarLabel: mt.mesLivraisons,
           showRefresh: true,
         }}
       />
