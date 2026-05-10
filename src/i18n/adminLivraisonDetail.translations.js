@@ -1,0 +1,126 @@
+const adminLivraisonDetailTranslations = {
+  fr: {
+    title: "Détail livraison",
+    subtitle: "Informations complètes de la livraison",
+    back: "Retour",
+    loading: "Chargement du détail...",
+    errorTitle: "Erreur",
+    retry: "Réessayer",
+
+    reference: "Référence",
+    mainInfo: "Informations principales",
+    technicalInfo: "Données techniques",
+
+    destination: "Destination",
+    description: "Description",
+    status: "Statut",
+    priority: "Priorité",
+    vehicle: "Véhicule",
+    weight: "Poids",
+    plannedDate: "Date prévue",
+    createdDate: "Date création",
+    deliveredDate: "Date livraison",
+    adminId: "ID Admin",
+    driverId: "ID Livreur",
+    score: "Score",
+
+    notProvided: "Non renseigné",
+    idMissing: "ID livraison manquant.",
+
+    statusPending: "En attente",
+    statusProgress: "En cours",
+    statusDelivered: "Livré",
+    statusCompleted: "Terminé",
+    statusCancelled: "Annulé",
+    statusUnknown: "Statut inconnu",
+
+    priorityVeryHigh: "Très haute",
+    priorityHigh: "Haute",
+    priorityMedium: "Moyenne",
+    priorityLow: "Basse",
+  },
+
+  en: {
+    title: "Delivery detail",
+    subtitle: "Full delivery information",
+    back: "Back",
+    loading: "Loading details...",
+    errorTitle: "Error",
+    retry: "Retry",
+
+    reference: "Reference",
+    mainInfo: "Main information",
+    technicalInfo: "Technical data",
+
+    destination: "Destination",
+    description: "Description",
+    status: "Status",
+    priority: "Priority",
+    vehicle: "Vehicle",
+    weight: "Weight",
+    plannedDate: "Planned date",
+    createdDate: "Created date",
+    deliveredDate: "Delivery date",
+    adminId: "Admin ID",
+    driverId: "Driver ID",
+    score: "Score",
+
+    notProvided: "Not provided",
+    idMissing: "Delivery ID missing.",
+
+    statusPending: "Pending",
+    statusProgress: "In progress",
+    statusDelivered: "Delivered",
+    statusCompleted: "Completed",
+    statusCancelled: "Cancelled",
+    statusUnknown: "Unknown status",
+
+    priorityVeryHigh: "Very high",
+    priorityHigh: "High",
+    priorityMedium: "Medium",
+    priorityLow: "Low",
+  },
+
+  mg: {
+    title: "Antsipirihan’ny livraison",
+    subtitle: "Fampahalalana feno momba ny livraison",
+    back: "Hiverina",
+    loading: "Maka ny antsipiriany...",
+    errorTitle: "Nisy olana",
+    retry: "Andramo indray",
+
+    reference: "Référence",
+    mainInfo: "Fampahalalana lehibe",
+    technicalInfo: "Données techniques",
+
+    destination: "Destination",
+    description: "Description",
+    status: "Statut",
+    priority: "Priorité",
+    vehicle: "Véhicule",
+    weight: "Lanja",
+    plannedDate: "Daty prévu",
+    createdDate: "Daty création",
+    deliveredDate: "Daty livraison",
+    adminId: "ID Admin",
+    driverId: "ID Livreur",
+    score: "Score",
+
+    notProvided: "Tsy voasoratra",
+    idMissing: "Tsy misy ID livraison.",
+
+    statusPending: "Miandry",
+    statusProgress: "En cours",
+    statusDelivered: "Livré",
+    statusCompleted: "Vita",
+    statusCancelled: "Annulé",
+    statusUnknown: "Statut tsy fantatra",
+
+    priorityVeryHigh: "Tena avo",
+    priorityHigh: "Avo",
+    priorityMedium: "Antonony",
+    priorityLow: "Ambany",
+  },
+};
+
+export default adminLivraisonDetailTranslations;
